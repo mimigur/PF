@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오 | 퍼포먼스 마케터</title>
+<meta name="description" content="병원 마케팅 중심의 퍼포먼스·바이럴 마케터 포트폴리오. 경력, 성과, 작업물을 한 페이지에서 확인할 수 있습니다.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cover" aria-hidden="true"><span>PERFORMANCE PORTFOLIO</span></div>
+
+<main class="page">
+
+  <header class="profile">
+    <div class="profile__photo"><img id="photo" src="images/profile-placeholder.svg" alt="프로필 사진"></div>
+    <div class="profile__text">
+      <p class="profile__role" id="role"></p>
+      <h1 class="profile__name" id="name"></h1>
+    </div>
+  </header>
+  <ul class="contact" id="contact"></ul>
+
+  <p class="headline" id="headline"></p>
+  <ul class="callout" id="summary"></ul>
+
+  <section class="section" aria-labelledby="t-metrics">
+    <h2 class="section__title" id="t-metrics">핵심 성과</h2>
+    <p class="section__desc">담당 기간 기준 대표 수치입니다.</p>
+    <div class="metrics" id="metrics"></div>
+  </section>
+
+  <section class="section" id="career" aria-labelledby="t-career">
+    <h2 class="section__title" id="t-career">기술경력서</h2>
+    <p class="section__desc">열람을 원하는 경력을 클릭하면 자세한 내용이 열립니다.</p>
+    <div class="toolbar" id="toolbar">
+      <button class="pill" data-view="list" aria-pressed="true">리스트</button>
+      <button class="pill" data-view="board" aria-pressed="false">보드</button>
+      <span class="toolbar__sep" aria-hidden="true"></span>
+      <button class="pill" data-type="" aria-pressed="true">전체</button>
+      <button class="pill" data-type="인하우스" aria-pressed="false">인하우스</button>
+      <button class="pill" data-type="에이전시" aria-pressed="false">에이전시</button>
+      <button class="pill" data-star="1" aria-pressed="false">◆만 보기</button>
+    </div>
+    <p class="legend"><i>◆</i> 표시는 직무 능력 향상 폭이 비교적 컸던 경험입니다.</p>
+    <div id="careerWrap">
+      <div class="table" id="table">
+        <div class="table__head" aria-hidden="true">
+          <span>소속</span><span>형태</span><span>포지션</span><span>근속</span><span>매체 운영</span><span>주 업무</span>
+        </div>
+        <div id="rows"></div>
+      </div>
+      <div class="board" id="board"></div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="t-works">
+    <h2 class="section__title" id="t-works">작업물</h2>
+    <p class="section__desc">이미지를 누르면 크게 볼 수 있습니다.</p>
+
+    <div class="works__block">
+      <h3>팀 업무용 워크시트</h3>
+      <p class="note" id="worksheetNote"></p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+
+    <div class="works__block">
+      <h3>광고용 랜딩페이지</h3>
+      <div class="linkcard" id="landing"></div>
+    </div>
+
+    <div class="works__block">
+      <h3>영상 콘텐츠</h3>
+      <p class="note" id="videoNote"></p>
+      <div class="videos" id="videos"></div>
+    </div>
+
+    <div class="works__block">
+      <h3>블로그</h3>
+      <div class="linkcard" id="blog"></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contactSection">
+    <h2>연락처</h2>
+    <ul class="contact" id="contact2"></ul>
+  </footer>
+
+</main>
+
+<dialog class="detail" id="detail" aria-labelledby="detailTitle">
+  <div class="detail__bar"><button class="detail__close" id="detailClose" type="button">닫기</button></div>
+  <div class="detail__body" id="detailBody"></div>
+</dialog>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+  <div class="viewer__bar"><span id="viewerTitle"></span><button class="detail__close" id="viewerClose" type="button">닫기</button></div>
+  <img id="viewerImg" alt="">
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
