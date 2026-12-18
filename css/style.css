@@ -24,6 +24,10 @@
   --tag-gray-bg:   #E3E2E0; --tag-gray-fg:   #32302C;
   --tag-orange-bg: #FADEC9; --tag-orange-fg: #49290E;
 
+  /* 상단 배너 */
+  --cover-height: 250px;                          /* 배너 높이 */
+  --cover-image: url("../images/banner.webp");    /* 배너 이미지 (교체: images/banner.webp 파일만 바꾸세요) */
+
   /* 크기 */
   --page-width: 920px;
   --radius: 6px;
@@ -45,7 +49,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .cover {
-  background: var(--cover); height: 120px; display: flex; align-items: center; justify-content: center;
+  background: var(--cover) var(--cover-image) center / cover no-repeat;
+  height: var(--cover-height); display: flex; align-items: center; justify-content: center;
 }
 .cover span {
   color: #fff; font-family: var(--font-title); font-weight: 300;
